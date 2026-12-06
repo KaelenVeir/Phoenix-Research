@@ -1,0 +1,5 @@
+# Phoenix Research Drop 001 — 2026-12-03
+
+A first public research preview focused on geometry-informed computation, abstract CellWave computation, and bounded transferable inference. Includes four shareable graphics, selected October inventory entries, experiment scope, and source fingerprints.
+
+No private research archive or implementation code is included. This release does not claim new tensor theorems, patent priority, or that Phoenix outperforms matched conventional solvers.

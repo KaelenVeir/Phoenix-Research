@@ -1,0 +1,126 @@
+{
+  "verification_date": "2026-12-06",
+  "source_archive_name": "Phoenix_Public_Research_Drop_001.zip",
+  "source_archive_sha256": "1335987d97f17179b9d789f0296ab6592c58b24705a5330c8c766619ded0cbae",
+  "source_archive_bytes": 615408,
+  "source_archive_crc_valid": true,
+  "base_repository": "KaelenVeir/Phoenix-Research",
+  "base_commit": "ff9fde5873e44d84b8131bf069132f42341156ad",
+  "payload_entries": 9,
+  "matching_payload_entries": 9,
+  "checksum_self_entry_matches": false,
+  "original_files_preserved_byte_for_byte": true,
+  "files": [
+    {
+      "path": "README.md",
+      "expected": "a6af6838435e4812bb0ac671da8d44b4badbd96857e7d59f6f90a6c14221bb8e",
+      "actual": "a6af6838435e4812bb0ac671da8d44b4badbd96857e7d59f6f90a6c14221bb8e",
+      "match": true,
+      "self_entry": false,
+      "repository_path": "evidence/original-package/README.original.txt"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "expected": "9d3624c52f7df6ef4563b4a3d0612fccbedb1075c3472b341ea16fa27a9a41ba",
+      "actual": "9d3624c52f7df6ef4563b4a3d0612fccbedb1075c3472b341ea16fa27a9a41ba",
+      "match": true,
+      "self_entry": false,
+      "repository_path": "evidence/original-package/RELEASE_NOTES.original.txt"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "expected": "4d0c3b570aaeb66d6cc0f37b551d82c6a713eae9e1b3d7a2d10213f9e64ec1d7",
+      "actual": "290bbf984cb87a259043f9374ec490b6cedefae4bd4e022cf32ebf739dcd289e",
+      "match": false,
+      "self_entry": true,
+      "repository_path": "evidence/original-package/SHA256SUMS.original.txt"
+    },
+    {
+      "path": "evidence/NOTES.md",
+      "expected": "f31b506d2a8fb5ef657a5dcd3196df34e03abfe11d2ed1a8744acba9a19adccc",
+      "actual": "f31b506d2a8fb5ef657a5dcd3196df34e03abfe11d2ed1a8744acba9a19adccc",
+      "match": true,
+      "self_entry": false,
+      "repository_path": "evidence/NOTES.md"
+    },
+    {
+      "path": "evidence/historical-excerpt.json",
+      "expected": "107c6c3949f728e119b777b1c9b1733ba3a5c126fed186b7068416ef2bf16f28",
+      "actual": "107c6c3949f728e119b777b1c9b1733ba3a5c126fed186b7068416ef2bf16f28",
+      "match": true,
+      "self_entry": false,
+      "repository_path": "evidence/historical-excerpt.json"
+    },
+    {
+      "path": "evidence/source-fingerprints.csv",
+      "expected": "e9fe5dc168d91068b0780f853bff3f415eb191dcd1da17c4415da402a63c3ed9",
+      "actual": "e9fe5dc168d91068b0780f853bff3f415eb191dcd1da17c4415da402a63c3ed9",
+      "match": true,
+      "self_entry": false,
+      "repository_path": "evidence/source-fingerprints.csv"
+    },
+    {
+      "path": "graphics/01-number-geometry.png",
+      "expected": "3ed70e5dd02784eecc1e7b53bd152faff56a6ef2876628ba06f94ba2c24f31d5",
+      "actual": "3ed70e5dd02784eecc1e7b53bd152faff56a6ef2876628ba06f94ba2c24f31d5",
+      "match": true,
+      "self_entry": false,
+      "repository_path": "graphics/01-number-geometry.png"
+    },
+    {
+      "path": "graphics/02-directional-prediction.png",
+      "expected": "89ffa9c62b164ae52ea54bcfac45b39c4721447800aabc1a9507a58225f1b205",
+      "actual": "89ffa9c62b164ae52ea54bcfac45b39c4721447800aabc1a9507a58225f1b205",
+      "match": true,
+      "self_entry": false,
+      "repository_path": "graphics/02-directional-prediction.png"
+    },
+    {
+      "path": "graphics/03-abstract-computation.png",
+      "expected": "de55d4e2d62b81a1b95c2c0a4a8bd967a8d3662198218cc3be2f79868e30ac65",
+      "actual": "de55d4e2d62b81a1b95c2c0a4a8bd967a8d3662198218cc3be2f79868e30ac65",
+      "match": true,
+      "self_entry": false,
+      "repository_path": "graphics/03-abstract-computation.png"
+    },
+    {
+      "path": "graphics/04-bounded-inference.png",
+      "expected": "479a4baace9afb203ff1c81b27ed22d3c205c940252f536bf33e6bf96f9ea586",
+      "actual": "479a4baace9afb203ff1c81b27ed22d3c205c940252f536bf33e6bf96f9ea586",
+      "match": true,
+      "self_entry": false,
+      "repository_path": "graphics/04-bounded-inference.png"
+    }
+  ],
+  "scope": "Archive integrity and restoration provenance only. No experiment rerun, external timestamp authentication, or underlying private archive validation.",
+  "checksum_self_entry_cause": "Not established from the package alone.",
+  "reconstructed_svg_paths_preserved": [
+    "graphics/01-number-geometry.svg",
+    "graphics/02-directional-prediction.svg",
+    "graphics/03-abstract-computation.svg",
+    "graphics/04-bounded-inference.svg"
+  ],
+  "primary_graphics": [
+    {
+      "section": 1,
+      "path": "graphics/01-number-geometry.png",
+      "provenance": "original release artwork"
+    },
+    {
+      "section": 2,
+      "path": "graphics/02-directional-prediction.svg",
+      "provenance": "December 5 explanatory reconstruction"
+    },
+    {
+      "section": 3,
+      "path": "graphics/03-abstract-computation.svg",
+      "provenance": "December 5 explanatory reconstruction"
+    },
+    {
+      "section": 4,
+      "path": "graphics/04-bounded-inference.svg",
+      "provenance": "December 5 explanatory reconstruction"
+    }
+  ],
+  "all_eight_graphics_compared_visually": true
+}

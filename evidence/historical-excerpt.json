@@ -1,0 +1,61 @@
+{
+  "source_file": "PHOENIX_MASTER_INVENTORY_EVIDENCE_v0_1_2026-10-28.json",
+  "source_sha256": "5104ee65630059556d22649a6f1d4457702dadee489d65e018c0ab3537921e2a",
+  "as_of": "2026-10-28",
+  "note": "Selected records reproduced from a dated internal index; not independently authenticated creation timestamps or proof of legal priority. Original source filenames and historical status preserved.",
+  "records": [
+    {
+      "id": "C001",
+      "group": "Mathematics, field dynamics, oscillation, and numerics",
+      "title": "Canonical Symbolic Coherence Engine (SCE) v1.0",
+      "description": "Three-fold R/E/F definitions and conserved distinctions; equations must not be silently rewritten.",
+      "status": "CANONICAL-HISTORICAL",
+      "source": "Resonance_RFAI_Carry_Forward_Master.docx"
+    },
+    {
+      "id": "C005",
+      "group": "Mathematics, field dynamics, oscillation, and numerics",
+      "title": "NAN / NVP",
+      "description": "Nodal Arc Network and Nodal Vector Potential; graph and flow representations.",
+      "status": "REFORMULATED",
+      "source": "Continuity_RI_RAI_Operational_Atlas_Master_2026-09-10.docx"
+    },
+    {
+      "id": "C068",
+      "group": "Representation, geometry, rendering, and spatial computation",
+      "title": "Number Ball / Q3 projection",
+      "description": "Separate addressing/topology lineage with eight sign states and twelve edges.",
+      "status": "REPRODUCTION-SCOPED",
+      "source": "NUMBER_GEOMETRY_DANCE_LAB_v0_1.md"
+    },
+    {
+      "id": "C069",
+      "group": "Representation, geometry, rendering, and spatial computation",
+      "title": "Number Diamond / octahedron",
+      "description": "V6 E12 F8 geometry; 17/17 tests in standalone fixture, no native Phoenix integration.",
+      "status": "TESTED STANDALONE",
+      "source": "TEST_REPORT.md"
+    },
+    {
+      "id": "PR-039",
+      "title": "NAN - Nodal Arc Network",
+      "kind": "Graph primitive",
+      "status": "REFORMULATED",
+      "source": "Continuity_RI_RAI_Operational_Atlas_Master_2026-09-10.docx"
+    },
+    {
+      "id": "PR-040",
+      "title": "NVP - Nodal Vector Potential",
+      "kind": "Flow primitive",
+      "status": "REFORMULATED",
+      "source": "Continuity_RI_RAI_Operational_Atlas_Master_2026-09-10.docx"
+    },
+    {
+      "id": "PR-061",
+      "title": "Crystal Logic / Cell Complex",
+      "kind": "Geometric computation primitive",
+      "status": "EXPERIMENTAL",
+      "source": "Continuity_RI_RAI_Operational_Atlas_Master_2026-09-10.docx"
+    }
+  ]
+}
