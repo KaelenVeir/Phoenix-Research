@@ -8,7 +8,7 @@ Independent research by **KaelenVeir** | 2026-12-03 | Experimental research
 
 Phoenix investigates computational geometry, local transformation rules, dynamic coupling, information propagation and evidence-aware AI architectures. The dated research inventory records Number Ball, Number Diamond, the Symbolic Coherence Engine and related network concepts by October 28, 2026. This first public drop shares selected evidence from subsequent experiments, with their limits intact.
 
-![Number geometry and illustrative cell configurations](graphics/01-number-geometry.svg)
+![Number Diamond and Number Ball Q3 schematics](graphics/01-number-geometry.svg)
 
 ## Selected results
 
@@ -32,10 +32,10 @@ This project is not claiming an established general intelligence, physical hardw
 
 ## Evidence
 
-- [Methods, boundaries and source notes](evidence/NOTES.md)
-- [Selected dated historical inventory records](evidence/historical-excerpt.json)
-- [Source archive and report fingerprints](evidence/source-fingerprints.csv)
+- [Evidence availability and recovery status](evidence/README.md)
 - [Public graphics](graphics/)
-- [Release notes](RELEASE_NOTES.md)
+- [Release and repository repair notes](RELEASE_NOTES.md)
 
-This is a lightweight research preview, not a runnable release. Source code and full replay packages are retained separately. The SVG illustrations are recreated from the public bundle's reported data; the original PNG artwork is retained separately. No claim is made that all Phoenix components are integrated or production-ready.
+The original detailed methods notes, selected historical inventory excerpt, source fingerprints and original release notes are not currently present in this public repository. They are not being represented as recovered or independently verified.
+
+This is a lightweight research preview, not a runnable release. Source code and full replay packages are retained separately. The four SVG illustrations were reconstructed on December 5, 2026 from the public README and recovered Research Drop 001 artwork. They are explanatory graphics, not raw experimental outputs or byte-identical originals. No claim is made that all Phoenix components are integrated or production-ready.
